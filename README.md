@@ -352,7 +352,7 @@ Při vývoji spolupracoval s AI asistentem **Claude (Anthropic)**, který napsal
 | Autor | AI asistent (Claude) |
 |---|---|
 | nápad a požadavky | většina kódu (Worker, hledání, skenování, statistiky, export do Excelu…) |
-| rozhodování, co a jak má aplikace dělat | návrhy technických řešení (párování telefonu přes QR kód, úprava a mazání jedním commitem, kontrola duplicit…) |
+| rozhodování, co a jak má aplikace dělat | návrhy technických řešení |
 | nastavení GitHubu a Cloudflare | hledání příčin chyb a psaní testů |
 | testování na skutečných zařízeních, hledání problémů | psaní návodu a technické dokumentace |
 
