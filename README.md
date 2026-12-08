@@ -206,25 +206,25 @@ Web sestaví seznam knih tak, že přečte všechny soubory `*.json` v `BOOK_FIL
 
 ```json
 {
-  "stk": "01-03-QWXZ",
-  "title": "Babička",
-  "author": "Božena Němcová",
-  "isbn": "9788000000008",
-  "year": "1855",
-  "description": "Příběh o životě na vsi a o babičce, která svou moudrostí spojuje celou rodinu.",
-  "location": { "Budova": "Vojtova" },
-  "keywords": ["próza", "venkov", "rodina", "babička", "19. století"],
-  "owner": "Škola",
+  "stk": "14-03-GMAN",
+  "title": "Half-Life 2: Raising the Bar",
+  "author": "David Hodgson",
+  "isbn": "9780761543640",
+  "year": "2004",
+  "description": "Kniha pojednává o zvedání laďky interaktivní fyziky a příběhu ve videohrách.",
+  "location": { "Budova": "Křížovice" },
+  "keywords": ["Páčidlo", "Fyzika", "Mimozemšťané", "Čas", "Válka"],
+  "owner": "Gordon Freeman",
   "matura": true,
   "entry": "isbn",
   "sources": ["Knihovny.cz"],
-  "reviewed": true,
+  "reviewed": false,
   "cover": "https://raw.githubusercontent.com/jemolotrab/AK-Database/main/BOOK_FILES/01-Cestina/Babi%C4%8Dka/obalka.jpg",
   "contents": [
     "https://raw.githubusercontent.com/jemolotrab/AK-Database/main/BOOK_FILES/01-Cestina/Babi%C4%8Dka/obsah-1.jpg",
     "https://raw.githubusercontent.com/jemolotrab/AK-Database/main/BOOK_FILES/01-Cestina/Babi%C4%8Dka/obsah-2.jpg"
   ],
-  "added": "2026-10-01T08:30:00.000Z",
+  "added": "2026-10-01T18:06:12.314Z",
   "updated": "2026-10-03T12:00:00.000Z"
 }
 ```
