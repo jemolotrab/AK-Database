@@ -208,7 +208,7 @@ Web sestaví seznam knih tak, že přečte všechny soubory `*.json` v `BOOK_FIL
 {
   "stk": "14-03-GMAN",
   "title": "Half-Life 2: Raising the Bar",
-  "author": "David Hodgson",
+  "author": "David S.J. Hodgson",
   "isbn": "9780761543640",
   "year": "2004",
   "description": "Kniha pojednává o zvedání laďky interaktivní fyziky a příběhu ve videohrách.",
