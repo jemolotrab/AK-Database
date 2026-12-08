@@ -325,21 +325,12 @@ GitHub Pages je zapnuté v nastavení repozitáře (Settings → Pages → *Depl
 
 ---
 
-## Našel jsi chybu? Majitelé a předání projektu
+## Našel jsi chybu?
 
 **Chyby a nápady:** otevři *Issue* v tomto repozitáři (záložka Issues) a popiš, co jsi dělal, co jsi čekal a co se stalo. Hodně pomůžou snímky obrazovky a text červené chyby. Případně kontaktuj současného majitele:
 
 - **Současný majitel / správce:** *(jméno, školní e-mail)* <!-- TODO: doplnit -->
 - **Účet Cloudflare patří:** *(jméno, e-mail)* <!-- TODO: doplnit -->
-
-**Při předání projektu** (maturita!) udělej všechno z toho. Jinak knihovna tiše přestane fungovat, nebo zůstane svázaná s někým, kdo už ve škole není:
-
-- [ ] převeď repozitář (Settings → *Transfer ownership*), nebo přidej nového správce jako administrátora,
-- [ ] ujisti se, že **účet Cloudflare** (a jeho obnovovací e-mail) patří škole nebo novému správci, ne jen soukromé osobě,
-- [ ] **změň heslo editoru** (`ADD_BOOK_PASSWORD`) a řekni ho jen těm, kdo ho potřebují,
-- [ ] vytvoř **nový token GitHubu** pod novým majitelem, změň `GITHUB_TOKEN` a starý token smaž,
-- [ ] pokud se změnil název repozitáře nebo adresa Workeru, aktualizuj `GITHUB_REPO` / `WORKER_URL` v `index.html` a v nastavení Workeru,
-- [ ] doplň do tohoto návodu nové kontakty.
 
 ---
 
